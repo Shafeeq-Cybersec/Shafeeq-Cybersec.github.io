@@ -1,9 +1,9 @@
 {
   "name": "Shafeeq S",
   "availabilityPill": "B.Tech CSBS '28 · Open to Internships",
-  "intro": "Cybersecurity engineer focused on Blue Team operations and AI security systems — SOC investigations, malware dissection, and LLM threat firewalls. Proven track record ranking in Global Top 6% in HTB Holmes CTF 2026, 93% LetsDefend SLA accuracy, and formal internship experience across Siemens, Codec Technologies, and ServiceNow.",
-  "aboutParagraph1": "I'm a Computer Science and Business Systems student at Panimalar Engineering College, specializing in Blue Team operations, SOC investigations, malware analysis, and AI security systems.",
-  "aboutParagraph2": "I enjoy investigating security alerts, dissecting suspicious binaries, and building practical defensive tools like ThreatLens and PromptShield. I also publish detailed forensic write-ups on my cybersecurity journal.",
+  "intro": "I study Computer Science and Business Systems at Panimalar Engineering College in Chennai. I investigate alerts in the LetsDefend SOC lab, write up the evidence on ShafeeqBlogs, and build tools for threat detection and AI security.",
+  "aboutParagraph1": "I’m Shafeeq S, a B.Tech student in Chennai. In a security operations center (SOC) lab, I follow alerts through endpoint and network logs to work out what happened.",
+  "aboutParagraph2": "I publish my findings on ShafeeqBlogs, including the questions the logs leave open. I also build defensive tools that help make security data easier to interpret.",
   "degree": "B.Tech CS & Business Systems",
   "college": "Panimalar Engineering College",
   "cgpa": "8.17 / 10",
@@ -20,9 +20,9 @@
     "reports": "12+",
     "reportsLabel": "Forensic",
     "reportsSub": "Reports",
-    "builds": "4",
-    "buildsLabel": "Flagship",
-    "buildsSub": "Security Tools"
+    "builds": "6",
+    "buildsLabel": "Security",
+    "buildsSub": "Projects"
   },
   "ctaText": "Interested in cybersecurity, threat detection, or AI security?",
   "ctaSub": "Open to internships, collaborations, and conversations."

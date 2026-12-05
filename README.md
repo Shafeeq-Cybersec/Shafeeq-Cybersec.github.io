@@ -6,7 +6,7 @@ A high-performance, visually immersive portfolio designed for a Cybersecurity An
 
 - **Interactive Cyber Background**: A dynamic radar/shield visualization reflecting cybersecurity themes.
 - **Physics-Based "Data Debris"**: Floating geometric shapes that react to scroll inertia and velocity using custom fluid drag physics.
-- **Dynamic Typing Interface**: Showcases multiple professional roles (SOC Analyst, Threat Hunter, etc.) with a smooth typing effect.
+- **Selected work**: Links an investigation report and a defensive security project directly from the profile.
 - **SOC-Focused Highlights**: Dedicated section for Incident Reports, Labs (LetsDefend), and Malware Analysis.
 - **Responsive Navigation**: Full support for desktop and mobile devices.
 - **Modern Tech Stack**: Built with React 18, Vite, Tailwind CSS, and Framer Motion.

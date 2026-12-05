@@ -78,7 +78,7 @@
     "type": "lab",
     "badge": "VIP+ Defender",
     "bullets": [
-      "Investigated 12+ real-world SOC alerts spanning Karma ransomware, XZ supply chain backdoor, DLL sideloading, and Quishing.",
+      "Investigated 12+ SOC lab alerts spanning Karma ransomware, XZ supply chain backdoor, DLL sideloading, and Quishing.",
       "Maintained a 93% incident investigation success rate and scored 3,907 points with 19,041 SLA rating.",
       "Extracted IOCs, mapped attacker behaviors across MITRE ATT&CK techniques, and executed host containment actions.",
       "Published detailed forensic incident write-ups on personal cybersecurity journal platform."

@@ -1,18 +1,17 @@
 [
   {
-    "badge": "01 / SOC INVESTIGATION & INTEL",
-    "title": "ThreatLens — SOC Investigation & Threat Intelligence Platform",
+    "badge": "01 / SOC INVESTIGATION",
+    "title": "ThreatLens — SOC Attack Reconstruction",
     "period": "2026",
-    "desc": "A self-hosted SOC platform that orchestrates concurrent threat intelligence feeds, correlates multi-stage attack telemetry, and surfaces actionable incident verdicts on an interactive dashboard.",
+    "desc": "A browser-based dashboard that turns security logs into an incident timeline. Explore a sample case or load logs to see which stages of an attack the evidence supports.",
     "capabilities": [
-      "Multi-pipeline signal collection running parallel queries against 70+ VirusTotal engines and Google Safe Browsing APIs.",
-      "Multi-source risk aggregation engine applying dynamic weights to telemetry without external dependencies.",
-      "Attack path reconstruction mapping alerts directly across MITRE ATT&CK techniques and Cyber Kill Chain phases.",
-      "Real-time event streaming and interactive triage via WebSocket/SocketIO pipelines."
+      "Analyze text, JSON, or CSV logs alongside sample investigations.",
+      "Review events by time, kill chain stage, and MITRE ATT&CK technique.",
+      "Export findings as JSON, a PDF report, or an ATT&CK Navigator layer."
     ],
-    "techTags": ["TypeScript", "Vite", "Tailwind CSS", "SocketIO", "MITRE ATT&CK", "Cyber Kill Chain"],
+    "techTags": ["TypeScript", "Vite", "MITRE ATT&CK", "Cyber Kill Chain"],
     "link": "https://shafeeq-cybersec.github.io/threatlens/",
-    "github": "https://github.com/Shafeeq-Cybersec/threat-intel-platform",
+    "github": "",
     "icon": "search"
   },
   {
@@ -76,5 +75,18 @@
     "link": "https://phishguard.kindgrass-b7ef1aa3.eastasia.azurecontainerapps.io/",
     "github": "https://github.com/Shafeeq-Cybersec/Phishguard",
     "icon": "bug"
+  },
+  {
+    "badge": "06 / THREAT INTELLIGENCE",
+    "title": "Security Operations & Threat Intelligence Platform",
+    "period": "2026",
+    "desc": "A self-hosted dashboard for checking suspicious URLs, files, and emails against multiple threat intelligence sources.",
+    "capabilities": [
+      "Compare signals from reputation services in a single investigation.",
+      "Inspect URL, file hash, and phishing findings through a live dashboard."
+    ],
+    "techTags": ["Python", "Flask", "SocketIO", "Threat Intelligence"],
+    "github": "https://github.com/Shafeeq-Cybersec/threat-intel-platform",
+    "icon": "search"
   }
 ]

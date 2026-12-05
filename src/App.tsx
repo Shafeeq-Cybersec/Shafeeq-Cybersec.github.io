@@ -38,7 +38,8 @@ import {
 import { motion, AnimatePresence } from 'motion/react';
 import Markdown from 'react-markdown';
 
-import { certificates, blogs, roles, projects, profile, skills, experience, education, achievements } from './data';
+import { certificates, blogs, projects, profile, skills, experience, education, achievements } from './data';
+import { SelectedWork } from './components/SelectedWork';
 import CyberShield from './components/CyberShield';
 import DataDebris from './components/DataDebris';
 
@@ -98,7 +99,6 @@ function CertCard({ cert, index, onOpen }: CertCardProps) {
 }
 
 export default function App() {
-  const [typedText, setTypedText] = useState('');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [certFilter, setCertFilter] = useState('');
@@ -108,35 +108,6 @@ export default function App() {
   const [selectedBlogIndex, setSelectedBlogIndex] = useState<number | null>(null);
   const [showScrollTop, setShowScrollTop] = useState(false);
   const [isBlogHovered, setIsBlogHovered] = useState(false);
-
-  // Typing effect logic
-  useEffect(() => {
-    let rIdx = 0;
-    let cIdx = 0;
-    let del = false;
-    let timeoutId: NodeJS.Timeout;
-
-    const type = () => {
-      const cur = roles[rIdx];
-      setTypedText(del ? cur.substring(0, cIdx--) : cur.substring(0, cIdx++));
-      
-      if (!del && cIdx > cur.length) {
-        del = true;
-        timeoutId = setTimeout(type, 1800);
-        return;
-      }
-      
-      if (del && cIdx < 0) {
-        del = false;
-        rIdx = (rIdx + 1) % roles.length;
-      }
-      
-      timeoutId = setTimeout(type, del ? 55 : 95);
-    };
-
-    type();
-    return () => clearTimeout(timeoutId);
-  }, []);
 
   // Scroll logic for active nav link and scroll-to-top
   useEffect(() => {
@@ -347,22 +318,14 @@ export default function App() {
                 hidden: { opacity: 0, y: 30, filter: 'blur(10px)' },
                 visible: { opacity: 1, y: 0, filter: 'blur(0px)', transition: { duration: 1, ease: [0.23, 1, 0.32, 1] } }
               }}
-              className="hero-name"
+              className="hero-name uppercase"
             >
-              SHAFEEQ S
+              {profile.name}
             </motion.h1>
             
-            <motion.div 
-              variants={{
-                hidden: { opacity: 0 },
-                visible: { opacity: 1, transition: { duration: 0.8 } }
-              }}
-              className="hero-typer"
-            >
-              <span className="hero-typer-prefix">I am a </span>
-              <span className="hero-typer-role">{typedText}</span>
-              <span className="hero-cursor" />
-            </motion.div>
+            <p className="mb-7 max-w-lg text-base leading-relaxed text-gray-300 sm:text-lg">
+              I investigate SOC lab alerts, write up the evidence, and build defensive security tools.
+            </p>
 
             {/* Stats card — 4-stat hero strip */}
             <motion.div
@@ -471,10 +434,11 @@ export default function App() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.8, ease: [0.33, 1, 0.68, 1] }}
         >
-          <h2 className="section-title">I Am <span>Shafeeq</span></h2>
+          <h2 className="section-title">About <span>{profile.name}</span></h2>
           <div className="about-text">
             <p>{profile.aboutParagraph1}</p>
             <p>{profile.aboutParagraph2}</p>
+            <SelectedWork />
           </div>
           <div className="about-grid">
             <div className="about-item">
@@ -837,7 +801,7 @@ export default function App() {
            viewport={{ once: true, margin: "-100px" }}
            transition={{ duration: 1, ease: [0.33, 1, 0.68, 1] }}
         >
-          <h2 className="section-title">My <span>Experience & Blogs</span></h2>
+          <h2 className="section-title">SOC <span>investigation reports</span></h2>
           <div className="flex justify-center mb-8">
             <a 
               href="https://shafeeq-cybersecblogs.vercel.app/" 
@@ -846,7 +810,7 @@ export default function App() {
               className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full bg-blue-600/10 hover:bg-blue-600/20 border border-blue-500/30 text-blue-400 font-medium text-sm transition-all duration-300 shadow-[0_0_20px_rgba(59,130,246,0.15)] hover:shadow-[0_0_25px_rgba(59,130,246,0.3)] hover:scale-105"
             >
               <Globe size={16} className="text-blue-400" />
-              <span>Visit My Full Blog Platform</span>
+              <span>Read ShafeeqBlogs</span>
               <ExternalLink size={14} className="text-blue-400" />
             </a>
           </div>
@@ -916,7 +880,7 @@ export default function App() {
                     </div>
                     <div className="border-t border-gray-700/50 pt-4 mb-4">
                       <div className="blog-title text-lg font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">
-                        {b.title}
+                        {b.link ? <a href={b.link} className="hover:underline">{b.title}</a> : b.title}
                       </div>
                       <p className="blog-desc text-sm text-gray-400 line-clamp-2 mb-6">
                         {b.desc}
