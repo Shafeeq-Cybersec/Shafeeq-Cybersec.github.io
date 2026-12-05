@@ -1158,10 +1158,7 @@ export default function App() {
                   <div className="w-10 h-10 rounded-full bg-blue-600/20 flex items-center justify-center">
                     <User size={20} className="text-blue-500" />
                   </div>
-                  <div>
-                    <div className="text-white font-medium">{blogs[selectedBlogIndex].author}</div>
-                    <div className="text-xs text-gray-500">Cybersecurity Analyst</div>
-                  </div>
+                  <p className="text-white font-medium">By {blogs[selectedBlogIndex].author}</p>
                 </div>
 
                 <div className="markdown-body">

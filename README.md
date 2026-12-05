@@ -1,6 +1,6 @@
-# Cybersecurity Portfolio - Shafeeq S
+# Shafeeq S | Cybersecurity Portfolio
 
-A high-performance, visually immersive portfolio designed for a Cybersecurity Analyst/Blue Team professional. This project features advanced animations, physics-based UI elements, and a sleek "Command Center" aesthetic.
+I'm Shafeeq S, a B.Tech student in Computer Science and Business Systems at Panimalar Engineering College in Chennai. My [portfolio](https://shafeeq-cybersec.github.io/) brings together the SOC lab investigations I publish on [ShafeeqBlogs](https://shafeeq-cybersecblogs.vercel.app/) and defensive security projects such as [CyberTwin](https://github.com/Shafeeq-Cybersec/CyberTwin).
 
 ## 🚀 Key Features
 
