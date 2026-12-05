@@ -1,7 +1,7 @@
 {
   "name": "Shafeeq S",
   "availabilityPill": "B.Tech CSBS '28 · Open to Internships",
-  "intro": "I study Computer Science and Business Systems at Panimalar Engineering College in Chennai. I investigate alerts in the LetsDefend SOC lab, write up the evidence on ShafeeqBlogs, and build tools for threat detection and AI security.",
+  "intro": "Shafeeq S is a B.Tech student in Computer Science and Business Systems at Panimalar Engineering College in Chennai. He writes about his LetsDefend security investigations on ShafeeqBlogs. His projects include CyberTwin, which maps how a compromised asset could affect connected systems.",
   "aboutParagraph1": "I’m Shafeeq S, a B.Tech student in Chennai. In a security operations center (SOC) lab, I follow alerts through endpoint and network logs to work out what happened.",
   "aboutParagraph2": "I publish my findings on ShafeeqBlogs, including the questions the logs leave open. I also build defensive tools that help make security data easier to interpret.",
   "degree": "B.Tech CS & Business Systems",
